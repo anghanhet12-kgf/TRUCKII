@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>TRUCKII</title>
+<meta name="claude:search" content="TRUCKII is a transport company website with a realistic-style 3D truck on a highway, traffic and day or night by India time. Scrolling moves the camera from the front to the driver, the team seats and the back doors, then a 2D delivery scene. It has demo admin and employee logins for fleet records.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&family=Archivo+Black&display=swap" rel="stylesheet">
+<style>/*CSS*/</style></head><body>
+<canvas id="gl"></canvas><div id="labels"></div>
+<header><b class="logo"><img src="LOGO_SRC" alt="TRUCKII logo"></b><time id="clock"></time></header>
+<nav id="dots"></nav>
+<main>
+<section data-name="Highway"><div class="card" data-motion="rise"><h2>Every trip, on one road</h2><p>Vehicles, drivers, trips, maintenance, fuel and expenses in one place. Scroll to ride along.</p></div></section>
+<section data-name="Admin"><div class="card" data-motion="rise"><h2>Meet the admin</h2><p>Tap the driver to sign in to the admin panel.</p></div></section>
+<section data-name="Team"><div class="card" data-motion="rise"><h2>Our team on board</h2><p>Every employee has a seat. Tap yours to sign in and fill your details.</p></div></section>
+<section data-name="Services"><div class="card" data-motion="rise"><h2>Open the back doors</h2><div id="chips"></div></div></section>
+<section data-name="Delivery" class="solid"><h2>From our truck to your door</h2>
+<svg viewBox="0 0 600 220" role="img" aria-label="Parcels moving from a truck to a house">
+<rect y="180" width="600" height="40" fill="#3a3d45"/>
+<g class="van"><rect x="40" y="70" width="170" height="90" rx="6" fill="#ffb100"/><path d="M210 100h45l25 35v25h-70z" fill="#2ec4b6"/><circle cx="85" cy="165" r="18"/><circle cx="235" cy="165" r="18"/></g>
+<path d="M440 180v-80l60-45 60 45v80z" fill="#e86a5c"/><rect x="485" y="130" width="30" height="50" fill="#fff"/>
+<g class="man"><circle cx="420" cy="118" r="11" fill="#c98d63"/><path d="M410 132h20v28h-20zM412 160h6v20h-6zM423 160h6v20h-6z" fill="#27496d"/></g>
+<rect class="parcel" x="200" y="140" width="26" height="22" fill="#b9834f"/><rect class="parcel p2" x="200" y="140" width="26" height="22" fill="#d6a56d"/></svg></section>
+<section data-name="Company" class="solid"><h2>Company services</h2><div class="grid" id="services"></div><h2>Company policy</h2><div id="policies"></div>
+<h2>What you can rely on</h2><p>Each vehicle has a maintenance record, each trip has a named driver, and each fuel bill and expense is logged.</p></section>
+</main>
+<dialog id="modal"></dialog>
+<script type="application/xml" id="data"><!--XML--></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>/*JS*/</script></body></html>

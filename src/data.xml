@@ -1,0 +1,24 @@
+<truckii>
+<admin name="Arjun Mehta" user="admin" pass="admin123"/>
+<employees pass="emp123">
+<employee id="E01" name="Priya Shah" role="Dispatcher" salary="34000" work="Plan next week's routes"/>
+<employee id="E02" name="Ravi Patel" role="Driver" salary="28000" work="Deliver the Surat load"/>
+<employee id="E03" name="Neha Joshi" role="Accounts" salary="36000" work="Close December fuel bills"/>
+<employee id="E04" name="Imran Khan" role="Mechanic" salary="30000" work="Service GJ04 CD 2210"/>
+<employee id="E05" name="Kiran Rao" role="Driver" salary="27500" work="Deliver the Rajkot load"/>
+<employee id="E06" name="Meera Iyer" role="Support" salary="26000" work="Call customers about delays"/>
+</employees>
+<module name="Vehicles" fields="Plate|Model|Status|Odometer km|Fuel %"><row>GJ04 AB 1024|Tata Prima|On trip|84200|68</row><row>GJ04 CD 2210|Ashok Leyland 3518|In service|121500|22</row><row>GJ04 EF 7781|BharatBenz 2823|Available|45900|91</row><row>GJ04 GH 3345|Eicher Pro 6035|On trip|67300|47</row></module>
+<module name="Drivers" fields="Name|Licence|Expiry|Status"><row>Ravi Patel|GJ04-2031|2027-01-25|On trip</row><row>Kiran Rao|GJ04-1877|2028-06-10|Active</row></module>
+<module name="Trips" fields="From|To|Driver|Date|Km|Revenue|Status"><row>Bhavnagar|Surat|Ravi Patel|2026-12-29|357|32000|Running</row><row>Bhavnagar|Ahmedabad|Ravi Patel|2026-12-21|172|18500|Done</row><row>Bhavnagar|Rajkot|Kiran Rao|2026-12-30|178|17000|Running</row><row>Surat|Bhavnagar|Kiran Rao|2026-12-18|357|29500|Done</row></module>
+<module name="Maintenance" fields="Plate|Work|Date|Cost|Status"><row>GJ04 AB 1024|Oil change|2026-12-18|4500|Done</row><row>GJ04 CD 2210|Brake repair|2026-12-31|12800|Due</row></module>
+<module name="Fuel" fields="Plate|Date|Litres|Cost"><row>GJ04 AB 1024|2026-12-29|120|11000</row><row>GJ04 GH 3345|2026-12-30|90|8300</row><row>GJ04 CD 2210|2026-12-20|140|12900</row></module>
+<module name="Expenses" fields="Item|Date|Amount"><row>Toll|2026-12-22|850</row><row>Parking|2026-12-27|300</row><row>Loading labour|2026-12-29|2200</row></module>
+<service name="Freight transport">Full and part loads by road.</service>
+<service name="Fleet tracking">Trip and vehicle status in one panel.</service>
+<service name="Door delivery">Pickup to doorstep.</service>
+<service name="Fleet care">Planned maintenance and fuel records.</service>
+<policy name="Safety">Drivers rest between long trips and check the vehicle before leaving.</policy>
+<policy name="Delivery">Report delays or damage to the customer the same day.</policy>
+<policy name="Privacy">Employee and customer details are used only for company work.</policy>
+</truckii>
